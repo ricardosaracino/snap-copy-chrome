@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+node_modules/
+dist/
+coverage/
+*.crx
+*.zip
+*.p12
