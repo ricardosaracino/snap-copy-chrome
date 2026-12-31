@@ -8,5 +8,5 @@
 
 ### Technical Changes
 
-- Clarify Git permissions, track [handoff status](handoffs/README.md) and add [continuous integration](.github/workflows/ci.yml) for the planning documents and handoff index.
+- Clarify Git permissions and track each handoff in the [status index](handoffs/README.md).
 - Align README navigation and privacy formatting. Add [agent instructions](AGENTS.md#start-here) for permission review and test planning.
