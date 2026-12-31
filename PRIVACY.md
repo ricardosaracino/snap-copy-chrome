@@ -1,4 +1,4 @@
-# Snap Copy for Chrome privacy notice
+# Snap Copy for Chrome Privacy Policy
 
 Last updated: 2026-12-27
 
@@ -38,5 +38,7 @@ You can refuse optional permissions, cancel the review or remove the extension. 
 excludes background clipboard monitoring, tracking, advertising, browsing history collection,
 permanent page scanning and third-party analytics. Pairing, receipts and burn require fresh privacy
 review before they are enabled.
+
+## Contact
 
 For privacy questions, contact <support@snapcopy.cc>. Avoid sending real transfer links or keys.

@@ -7,7 +7,9 @@ temporary Snap Copy link or QR code.
 There is no installable build or Chrome Web Store listing yet. You can use
 [Snap Copy on the web](https://snapcopy.cc/) today.
 
-[Start implementation](handoffs/snap-copy-chrome.md) · [All handoffs](handoffs/README.md) · [Permissions](PERMISSIONS.md) · [Privacy](PRIVACY.md) · [Testing](TESTING.md) · [Ecosystem roadmap](https://github.com/ricardosaracino/snap-copy-proposal/blob/main/ROADMAP.md)
+**[Start implementation](handoffs/snap-copy-chrome.md)** · [All handoffs](handoffs/README.md) · [Permissions](PERMISSIONS.md) · [Testing](TESTING.md) · [Ecosystem roadmap](https://github.com/ricardosaracino/snap-copy-proposal/blob/main/ROADMAP.md)
+
+[Privacy policy](PRIVACY.md) · [MIT license](LICENSE) · [Agent guide](AGENTS.md) · [Changelog](CHANGES.md)
 
 ## Proposed workflow
 
@@ -46,4 +48,8 @@ add reproducible build, lint, type-check and test scripts, then replace this pla
 verified setup instructions. Bundle all executable dependencies locally. Keep signing material and
 generated packages outside version control.
 
-[Contributing](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Report a security concern](SECURITY.md) · [Changes](CHANGES.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Report a security concern](SECURITY.md)
+
+## License
+
+[MIT License](LICENSE) · Copyright © 2026 Ricardo Saracino
