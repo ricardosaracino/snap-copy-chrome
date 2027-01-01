@@ -8,6 +8,12 @@ Depends on the receipt contract and server-enforced exclusive claims.
 
 Related handoffs — [Transfer receipts](transfer-receipts.md)
 
+## Delivery requirements
+
+Burn defaults off. A sender can toggle **Burn all** and individual fire icons. Apply the setting before publication for queued files. Lock changes during a claim. Explain that only a confirmed save removes the server copy. Unsupported clients must decline protected originals.
+
+After saving, use **Burning** in the pending colour and show burning and burned counts. Retry an uncertain confirmation with the same claim. Once deletion is confirmed, remove the row and preview on both sides. Keep the totals and completion summary even for an empty list. Never delete the saved destination.
+
 ## Integration points
 
 Use policy-aware transfer creation and private receipt status from the review page. Default the option off and keep it unavailable for unsupported flows.
@@ -15,7 +21,7 @@ Use policy-aware transfer creation and private receipt status from the review pa
 ## Implementation
 
 1. State the per-file removal rule, confirmable destination requirement and retry limitation before the user sends. Preserve the policy on upload retry.
-2. On an unsupported policy or creation failure, stop with a clear message. Do not retry as a normal share. Replace a consumed result with its confirmed state and remove stale share actions.
+2. On an unsupported policy or creation failure, stop with a clear message. Do not retry as a normal share. Remove consumed rows and remove stale share actions.
 
 ## Acceptance
 

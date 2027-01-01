@@ -17,7 +17,8 @@ Start with the extension handoff. Later integrations are optional and must stay 
 | [Strip metadata](strip-metadata.md) | Planned | Offer photo cleaning for image bytes the extension is authorized to read. | SM |
 | [Shared WebSockets](websockets.md) | Planned | Use the shared event channel only while a visible extension view needs updates. | WS |
 | [Snap Copy Live](snap-copy-live.md) | Planned | Offer a currently approved pair as an explicit destination in the review page. | PL |
-| [Transfer receipts](transfer-receipts.md) | Planned | Let senders see an opt-in report while the result page remains open. | TR |
+| [Sender recovery](sender-recovery.md) | Planned | Recover private sender status with a one-time code. | RCV |
+| [Transfer receipts](transfer-receipts.md) | Planned | Let senders see an opt-in report on the private status page. | TR |
 | [Burn after download](burn-after-download.md) | Planned | Offer burn only after the API and compatible receivers can enforce it. | BA |
 
 ## Verification
